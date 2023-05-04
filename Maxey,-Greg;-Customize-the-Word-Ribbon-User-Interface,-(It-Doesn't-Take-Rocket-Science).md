@@ -1,4 +1,3 @@
-## Title
 <p>[Customize the Word Ribbon User Interface, (It Doesn't Take Rocket Science)](https://gregmaxey.com/word_tip_pages/customize_ribbon_main.html)</p>
 ### Notes
 <p>XML scripts are used to customise the Ribbon. Maxey uses the Customise the Ribbon functions in MS Word and the then Custom UI editor - now available at this [GitHub repository](https://github.com/fernandreu/office-ribbonx-editor/releases). Custom XML in Word requires Open Office XML file relationships. 
